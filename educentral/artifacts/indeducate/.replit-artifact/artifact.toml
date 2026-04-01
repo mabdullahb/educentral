@@ -1,0 +1,32 @@
+kind = "web"
+previewPath = "/"
+title = "IndEducate - India's AI School Management System"
+version = "1.0.0"
+id = "artifacts/indeducate"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 8080
+
+[services.development]
+run = "cd /home/runner/workspace/educentral && pnpm --filter @workspace/indeducate run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/indeducate", "run", "build" ]
+publicDir = "artifacts/indeducate/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "8080"
+BASE_PATH = "/"
+API_PORT = "3001"

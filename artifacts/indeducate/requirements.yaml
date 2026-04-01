@@ -1,0 +1,11 @@
+packages:
+  "recharts": "Dashboard analytics charts"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes"
+  "framer-motion": "Animations"
+  "lucide-react": "Icons"
+  "date-fns": "Date formatting for attendance and fees"
+images: []
+notes:
+  - Using generated Orval hooks from @workspace/api-client-react
+  - Admin layout handles authentication redirects based on localStorage token
